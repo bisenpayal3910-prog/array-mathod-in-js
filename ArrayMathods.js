@@ -19,19 +19,7 @@ let pass = marks.filter(mark => mark >= 40)
 console.log(pass);
 
 
-// find()
-// sirf pehle matching element ko return karta hai
-
-// let numbers = [10,20,30,40];
-// let result = numbers.find(num => num > 10);
-// console.log(result);
 
 
-// reduce() Method
-// array ke sare elsement ko ek single value me convert karta hai
 
-let n = [10,20,30,40];
-
-let sum = n.reduce((total,num) => total + num, 0)
-console.log(sum); 
 
